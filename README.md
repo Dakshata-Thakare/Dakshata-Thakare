@@ -1,6 +1,13 @@
 # 💫 About Me:
-🔭 I’m currently working on Django Smart City Project and FastAPI Inventory Management System<br>👯 I’m looking to collaborate on Python, Django, FastAPI, and Backend Development projects<br>🤝 I’m looking for help with System Design, Cloud Architecture, and High-Scale Applications<br>🌱 I’m currently learning FastAPI, PostgreSQL, Redis, Docker, AWS, CI/CD, and System Design<br>💬 Ask me about Python, Django, Django REST Framework, FastAPI, REST APIs, PostgreSQL, Redis, Celery,and AWS<br>⚡ Fun fact: I enjoy optimizing APIs, solving LeetCode problems, and building scalable backend systems
 
+🔭 I’m currently working on Django Smart City Project and FastAPI Inventory Management System
+👯 I’m looking to collaborate on Python, Django, FastAPI, and Backend Development projects
+🏆 Achieved a 150+ Day LeetCode Streak, consistently solving Data Structures & Algorithms problems
+🤝 I’m looking for help with System Design, Cloud Architecture, and Scalable Distributed Systems
+🌱 I’m currently learning FastAPI, PostgreSQL, Redis, Docker, AWS, CI/CD, and System Design
+💬 Ask me about Python, Django, Django REST Framework, FastAPI, REST APIs, PostgreSQL, Redis, Celery, and AWS
+⚡ Passionate about optimizing APIs, improving application performance, and building scalable backend systems
+⚡ Fun fact: I enjoy optimizing APIs, solving LeetCode problems, and building scalable backend systems
 
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/_dakshata.__) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/dakshata-thakare-38835b27b) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:dakshaa18@gmail.com) 
